@@ -1,0 +1,15 @@
+# MLB Offensive Breakout Prediction: capstone dependencies
+# Python 3.10 or newer (the notebook uses str.removeprefix and match-free syntax
+# from 3.9+, and pandas groupby(..., include_groups=False) from pandas 2.2).
+#
+# Install with:  pip install -r requirements.txt
+
+curl_cffi>=0.7,<1.0          # browser-fingerprinted HTTP client for the FanGraphs / Savant APIs
+matplotlib>=3.8,<4.0         # all charts
+numpy>=2.0,<3.0              # numerics
+pandas>=2.2,<3.0             # data frames, groupby(include_groups=False)
+scikit-learn>=1.5,<2.0       # pipelines, GridSearchCV, GroupKFold, models, metrics
+seaborn>=0.13,<0.14          # categorical boxplot in Step 5.4 (needs the 0.13 linecolor API)
+
+# Running the notebook itself also requires a Jupyter front end, e.g.:
+# jupyterlab>=4.0,<5.0
