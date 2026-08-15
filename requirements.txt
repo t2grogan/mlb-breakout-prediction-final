@@ -1,6 +1,7 @@
 # MLB Offensive Breakout Prediction: capstone dependencies
-# Python 3.10 or newer (the notebook uses str.removeprefix and match-free syntax
-# from 3.9+, and pandas groupby(..., include_groups=False) from pandas 2.2).
+# Python 3.9 or newer: the notebook calls str.removeprefix and annotates a return
+# type as tuple[float, float], and both of those need 3.9 at runtime. Nothing here
+# is 3.10-only. pandas 2.2 is required separately for groupby(include_groups=False).
 #
 # Install with:  pip install -r requirements.txt
 

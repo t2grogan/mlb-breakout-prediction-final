@@ -4,7 +4,7 @@ Predicting year-over-year change in MLB hitter wRC+ from Statcast and FanGraphs 
 
 **UC Berkeley ML/AI Program Capstone** · Thomas Grogan
 
-**Technical notebook:** [`breakout_model.ipynb`](breakout_model.ipynb)
+**Technical notebook:** [`breakout_model.ipynb`](breakout_model.ipynb) (or view it on [nbviewer](https://nbviewer.org/github/t2grogan/mlb-breakout-prediction-final/blob/main/breakout_model.ipynb))
 
 ---
 
@@ -243,11 +243,13 @@ The list splits into two groups worth reading differently. The first six are **r
 ## Repository contents
 
 ```
-mlb-offensive-breakout-prediction/
+mlb-breakout-prediction-final/
 ├── README.md                       This file
 ├── breakout_model.ipynb            Full technical analysis
 ├── requirements.txt                Python dependencies
 ├── images/                         Charts embedded in this README
+│   ├── feature_correlations.png
+│   └── watchlist_hit_rate.png
 └── data/
     ├── stats.csv                           Baseball Savant export (2015-2025)
     ├── fangraphs_batting_2015_2025.csv     Cached FanGraphs API pull
